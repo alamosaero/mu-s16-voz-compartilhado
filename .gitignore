@@ -1,0 +1,39 @@
+# Arquivos ignorados neste repo de colaboração
+# Base do cliente/servidor e dados privados
+Season16-VoZ/
+Release/
+Local/
+Backups/
+Database/
+DataBase/
+*.mdf
+*.ldf
+*.bak
+*.sql
+*.dmp
+*.db
+*.ini
+*.conf
+*.key
+*.pem
+*.pfx
+*.lic
+# Binários e intermediários
+*.exe
+*.dll
+*.bmd
+*.ozg
+*.ozj
+*.ozd
+*.obj
+*.pdb
+*.map
+*.log
+bin/
+obj/
+build/
+# Arquivos temporários
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
