@@ -1,6 +1,6 @@
 # Projeto MU Season 16 (VoZ)
 
-Espaço privado de colaboração para fontes próprias, documentação e mudanças revisadas do projeto local Season 16.
+Espaço de colaboração para fontes próprias, documentação e mudanças revisadas do projeto local Season 16.
 
 ## Conteúdo inicial
 
@@ -12,8 +12,11 @@ Este repositório começa apenas com material próprio revisável. Ele não dist
 
 ## Antes de publicar
 
-Crie este repositório como Private e convide o outro administrador pelo nome de usuário exato do GitHub. Revise os arquivos staged antes de cada envio. Nunca adicione senhas, dumps de banco, contas, arquivos de licença, executáveis da base ou arquivos do cliente/servidor.
+Este repositório é público. Revise cada arquivo antes de publicar mudanças. Revise os arquivos staged antes de cada envio. Nunca adicione senhas, dumps de banco, contas, arquivos de licença, executáveis da base ou arquivos do cliente/servidor.
 
 ## Trabalho em conjunto
 
 Use branches para mudanças e Pull Requests para revisão. GitHub guarda versões de código e documentação; ele não sincroniza o banco de dados nem os serviços rodando no PC. Para testar o servidor que está neste PC, configure acesso remoto privado separadamente e compartilhe somente com o administrador autorizado.
+
+As fontes personalizadas do glow estão em glow/. Consulte docs/Glow-RGB.md para as dependências e a integração.
+
