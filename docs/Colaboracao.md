@@ -1,19 +1,24 @@
-# Colaboração segura
+# Colaboração no S16
 
-## GitHub
+## Baixar e atualizar
 
-- Repositório privado, com acesso somente aos administradores escolhidos.
-- Cada administrador clona o repo, cria uma branch, faz commits e abre Pull Request.
-- Não commitar credenciais, dados pessoais, banco de dados, executáveis ou conteúdo proprietário sem autorização/licença para redistribuir.
-- Antes de enviar, revisar git status e git diff --cached; conferir que não há .ini, .sql, .bak, logs, chaves, dumps ou arquivos grandes da base.
-- Não colocar binários do cliente/servidor no Git. O GitHub bloqueia arquivos regulares acima de 100 MiB; Git LFS tem limites e cotas próprias.
+No PC de cada administrador, instale Git e execute:
 
-## Acesso ao servidor em execução
+    git clone https://github.com/alamosaero/mu-s16-voz-compartilhado.git
+    cd mu-s16-voz-compartilhado
 
-GitHub não conecta o outro PC ao servidor MU que roda aqui. Para isso, use uma VPN privada como Tailscale, compartilhe o computador somente com a conta do outro administrador e limite o firewall/serviços aos endereços necessários. O Tailscale ainda não está instalado/configurado neste PC; a tentativa anterior de instalação não foi concluída.
+Para buscar mudanças aprovadas:
 
-Não abra portas do roteador para o público como atalho. A configuração remota deve ser validada antes de liberar o servidor.
+    git pull --ff-only origin main
 
-## Cópia/backup
+Para contribuir, use uma branch e abra um Pull Request. O envio exige acesso de colaborador ao repositório. Se houver alterações locais, guarde-as em um commit antes de atualizar.
 
-Manter backup separado do banco e da instalação antes de qualquer atualização. O Git versiona código/documentação, não substitui backup consistente do banco nem sincronização de arquivos em uso.
+## Conteúdo e segurança
+
+Este repositório é público. Revise cada mudança antes de enviar. Nunca inclua senhas, bancos, licenças, logs ou executáveis da instalação. A base completa do jogo e os arquivos personalizados de mídia precisam ser disponibilizados por um canal autorizado separado.
+
+## Executar o servidor
+
+O GitHub distribui as fontes e a documentação aqui presentes. Para jogar localmente, cada PC precisa de uma instalação compatível do cliente, servidor e banco configurados. Para testar no servidor do proprietário, configure acesso por uma rede privada e ajuste o endereço do cliente. O Tailscale ainda não está configurado neste ambiente.
+
+Mantenha backups separados da instalação e do banco. As mudanças no banco não são sincronizadas pelo Git.
